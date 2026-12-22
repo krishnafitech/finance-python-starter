@@ -1,0 +1,14 @@
+{
+  "lessons": [
+    {"number": 1, "file": "01_variables.py",
+     "title": {"en": "Variables and arithmetic with money", "hi": "पैसों के साथ वेरिएबल और गणित"}},
+    {"number": 2, "file": "02_lists.py",
+     "title": {"en": "Lists and totals", "hi": "लिस्ट और कुल योग"}},
+    {"number": 3, "file": "03_dictionaries.py",
+     "title": {"en": "Dictionaries for budget lines", "hi": "बजट लाइनों के लिए डिक्शनरी"}},
+    {"number": 4, "file": "04_functions.py",
+     "title": {"en": "Functions for variance percent", "hi": "वेरिएंस प्रतिशत के लिए फ़ंक्शन"}},
+    {"number": 5, "file": "05_read_csv.py",
+     "title": {"en": "Reading a small CSV file", "hi": "एक छोटी CSV फ़ाइल पढ़ना"}}
+  ]
+}
