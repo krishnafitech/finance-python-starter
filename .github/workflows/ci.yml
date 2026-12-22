@@ -21,4 +21,4 @@ jobs:
       - name: Test
         run: pytest -q
       - name: Demo
-        run: fpstart run 5 --lang en
+        run: fpstart run 5

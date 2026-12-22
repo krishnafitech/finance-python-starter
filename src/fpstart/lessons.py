@@ -7,9 +7,6 @@ import subprocess
 import sys
 from pathlib import Path
 
-LANGS = ("en", "hi")
-
-
 def find_lessons_dir(explicit: str | None = None) -> Path:
     """Use --lessons-dir if given, else lessons/ in the current folder, else the repo copy."""
     candidates = [Path(explicit)] if explicit else [Path.cwd() / "lessons",
@@ -25,10 +22,8 @@ def load_manifest(root: Path) -> list[dict]:
     return sorted(data["lessons"], key=lambda x: x["number"])
 
 
-def lesson_path(root: Path, lesson: dict, lang: str) -> Path:
-    if lang not in LANGS:
-        raise ValueError(f"lang must be one of {', '.join(LANGS)}")
-    return root / lang / lesson["file"]
+def lesson_path(root: Path, lesson: dict) -> Path:
+    return root / "en" / lesson["file"]
 
 
 def get_lesson(lessons: list[dict], number: int) -> dict:
