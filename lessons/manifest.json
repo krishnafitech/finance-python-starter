@@ -1,0 +1,9 @@
+{
+  "lessons": [
+    {"number": 1, "file": "01_variables.py", "title": "Variables and arithmetic with money"},
+    {"number": 2, "file": "02_lists.py", "title": "Lists and totals"},
+    {"number": 3, "file": "03_dictionaries.py", "title": "Dictionaries for budget lines"},
+    {"number": 4, "file": "04_functions.py", "title": "Functions for variance percent"},
+    {"number": 5, "file": "05_read_csv.py", "title": "Reading a small CSV file"}
+  ]
+}
