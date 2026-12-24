@@ -53,4 +53,4 @@ The tests run every lesson, check known values in lessons 1 and 5, and check the
 
 ## License
 
-MIT
+MIT. Copyright (c) 2026 Krishna Singh. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
